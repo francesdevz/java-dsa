@@ -6,8 +6,12 @@ public class Names {
 
     private final List<String> listOfName;
 
-    Names(List<String> name) {
+    public Names(List<String> name) {
         this.listOfName = List.copyOf(name);
+    }
+
+    public List<String> getListOfName() {
+        return this.listOfName;
     }
 
 }
